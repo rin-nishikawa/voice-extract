@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/service-account*.json)",
+      "Bash(cat *.env*)",
+      "Bash(cat *service-account*)",
+      "Bash(less *.env*)",
+      "Bash(head *.env*)",
+      "Bash(tail *.env*)",
+      "Bash(grep * .env*)",
+      "Bash(source .env*)"
+    ]
+  }
+}
